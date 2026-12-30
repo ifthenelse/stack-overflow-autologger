@@ -5,3 +5,8 @@ node_modules/
 .idea
 *.code-workspace
 *.log
+# Added by create-code-workspace 4.5.1
+.specstory/
+.claude/worktrees/
+.claude/skills/
+.agents/skills/
