@@ -1,3 +1,4 @@
+import { fixupPluginRules } from '@eslint/compat';
 import js from '@eslint/js';
 import prettier from 'eslint-plugin-prettier';
 import globals from 'globals';
@@ -11,7 +12,7 @@ export default [
       sourceType: 'module',
       globals: { ...globals.browser, ...globals.node },
     },
-    plugins: { prettier },
+    plugins: { prettier: fixupPluginRules(prettier) },
     rules: {
       'prettier/prettier': 'error',
       'no-console': 'warn',
