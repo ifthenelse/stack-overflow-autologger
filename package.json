@@ -11,14 +11,13 @@
   "author": "Andrea Collet<info@andreacollet.it>",
   "license": "ISC",
   "dependencies": {
-    "puppeteer-core": "^9.0.0",
-    "puppeteer-extra": "^3.1.18"
+    "puppeteer-core": "^26.3.0"
   },
   "devDependencies": {
     "@eslint/compat": "^2.1.1",
     "@eslint/js": "^10.0.1",
     "dotenv-extended": "^3.2.0",
-    "eslint": "^10.0.1",
+    "eslint": "^10.17.0",
     "eslint-config-prettier": "^8.2.0",
     "eslint-plugin-prettier": "^4.2.5",
     "globals": "^17.15.1",
