@@ -1,0 +1,12 @@
+node_modules
+dist
+build
+coverage
+package-lock.json
+skills-lock.json
+*.code-workspace
+.mcp.json
+.vscode/mcp.json
+AGENTS.md
+.specstory
+.claude

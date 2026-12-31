@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+
+npm exec --no -- eslint . --format=stylish
+npm exec --no -- prettier --check .

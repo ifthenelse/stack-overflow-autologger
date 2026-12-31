@@ -7,3 +7,8 @@ node_modules/
 *.log
 
 .specstory/
+
+# Added by create-code-workspace 4.5.1
+.claude/worktrees/
+.claude/skills/
+.agents/skills/
