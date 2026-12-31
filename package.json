@@ -20,7 +20,7 @@
     "dotenv-extended": "^3.2.0",
     "eslint": "^10.0.1",
     "eslint-config-prettier": "^8.2.0",
-    "eslint-plugin-prettier": "^3.4.0",
+    "eslint-plugin-prettier": "^4.2.5",
     "globals": "^17.15.1",
     "prettier": "^2.2.1",
     "user-agents": "^2.1.288"
