@@ -1,0 +1,26 @@
+{
+  "skills": {
+    "github-repo-hardening": {
+      "commit": "1162d74edf019d2bc55ad340100262639eaf1253",
+      "computedHash": "12052fcd3a87bb18d2bbc509fa391c5c349d13ca8b66054e853d3119518fef01",
+      "skillPath": "SKILL.md",
+      "source": "ifthenelse/Github-Repo-Hardening",
+      "sourceType": "github"
+    },
+    "oss-showcase": {
+      "commit": "9bb25e8f79faebe3286bd9ce7fd3f3d030ffbeb5",
+      "computedHash": "b8b4c1b63d95809de16188236db067c870323f89296851522fc7b27870fb7c3e",
+      "skillPath": "SKILL.md",
+      "source": "ifthenelse/oss-showcase",
+      "sourceType": "github"
+    },
+    "tech-budget": {
+      "commit": "ea78548c7dd1b984cb5434c424ef6cb13c54c84f",
+      "computedHash": "557a4ee29b0d624f470392853d98269bdc8510857f69952845490d26ddc9496d",
+      "skillPath": "SKILL.md",
+      "source": "ifthenelse/Tech-budget",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
